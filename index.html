@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Anisa! ✨</title>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="background-overlay"></div>
+    <div id="particles-container"></div>
+
+    <audio id="bgMusic" loop>
+        <source src="assets/music.mp3" type="audio/mpeg">
+    </audio>
+
+    <main>
+        <section class="slide" id="slide1">
+            <div class="content" data-aos="zoom-in">
+                <h3>For Someone Special</h3>
+                <h1>A Special Day</h1>
+                <p>Scroll kebawah untuk kejutan ✨</p>
+                <button onclick="playMusic()" class="btn-play">Mulai Keajaiban</button>
+            </div>
+        </section>
+
+        <section class="slide" id="slide2">
+            <div class="content" data-aos="fade-up">
+                <h1 class="glow-text">Happy Birthday!</h1>
+                <h2 class="birthday-name" data-aos="zoom-in" data-aos-delay="400">
+                    Anisa Fitri Safira
+                </h2>
+                <div class="main-photo-frame">
+                    <img src="assets/foto1.jpg" alt="Birthday" class="main-photo">
+                </div>
+                <p class="mt-2">Semoga harimu seindah senyummu.</p>
+            </div>
+        </section>
+
+        <section class="slide" id="slide3">
+            <div class="content flex-content" data-aos="fade-right">
+                <div class="text-side">
+                    <h2>Yang Tercantik...</h2>
+                    <p>Terima kasih telah menjadi alasan di balik banyak kebahagiaan. Dunia terasa lebih cerah sejak ada kamu di dalamnya.</p>
+                </div>
+                <div class="photo-side">
+                    <img src="assets/foto2.jpg" class="side-photo" alt="Candid">
+                </div>
+            </div>
+        </section>
+
+        <section class="slide" id="slide4">
+            <div class="content" data-aos="fade-up">
+                <h2>Doa Untukmu</h2>
+                <div class="wishes-box">
+                    <p>Semoga di usia ini, langkahmu selalu ringan, hatimu selalu tenang, dan setiap impian yang kamu langitkan segera dipeluk oleh semesta. ❤️</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="slide" id="slide5">
+            <div class="content">
+                <h2 data-aos="fade-down">Kenangan Kita</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100"><img src="assets/g1.jpg"></div>
+                    <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200"><img src="assets/g2.jpg"></div>
+                    <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300"><img src="assets/g3.jpg"></div>
+                    <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400"><img src="assets/g4.jpg"></div>
+                    <div class="gallery-item" data-aos="zoom-in" data-aos-delay="500"><img src="assets/g5.jpg"></div>
+                    <div class="gallery-item" data-aos="zoom-in" data-aos-delay="600"><img src="assets/g6.jpg"></div>
+                    <div class="gallery-item" data-aos="zoom-in" data-aos-delay="700"><img src="assets/g7.jpg"></div>
+                    <div class="gallery-item" data-aos="zoom-in" data-aos-delay="800"><img src="assets/g8.jpg"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="slide" id="slide6">
+            <div class="content">
+                <h2 data-aos="zoom-out">Pesan Kecil</h2>
+                <div class="envelope-wrapper" onclick="toggleLetter()">
+                    <div class="envelope">
+                        <div class="letter">
+                            <p>Mungkin aku bukan yang pertama, tapi aku ingin menjadi yang terakhir merayakan setiap bahagia bersamamu. I Love You! ❤️</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="click-hint">Klik amplopnya ya!</p>
+            </div>
+        </section>
+
+        <section class="slide" id="slide7">
+            <div class="content" data-aos="fade-up">
+                <h1 class="last-text">I Love You Always</h1>
+                <p>Happy Birthday, Sayang! ✨</p>
+                <div class="footer-ornament">💖 ✨ 💖</div>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
